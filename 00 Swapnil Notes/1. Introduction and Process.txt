@@ -1,0 +1,119 @@
+--  Project new create step--
+
+PS C:\Users\Swapnil Pawar\Documents\React_NIT> npm create vite@latest
+
+> npx
+> create-vite
+
+│
+◇  Project name:
+│  firstproject
+│
+◇  Select a framework:
+│  React
+│
+◇  Select a variant:
+│  JavaScript
+│
+◇  Use rolldown-vite (Experimental)?:
+│  No
+│
+◇  Install with npm and start now?
+│  Yes
+│
+◇  Scaffolding project in C:\Users\Swapnil Pawar\Documents\React_NIT\firstproject...
+│
+◇  Installing dependencies with npm...
+
+added 157 packages, and audited 158 packages in 56s
+
+33 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+◇  Starting dev server...
+> firstproject@0.0.0 dev -->firstproject crete 
+> vite
+
+  VITE v7.3.1  ready in 410 ms
+
+  ➜  Local:   http://localhost:5173/ -->sever create firstproject
+  ➜  Network: use --host to expose
+  ➜  press h + enter to show help
+
+
+  -----------------------------------------------
+
+    --Project nasel tar not exit manate---   
+             
+PS C:\Users\Swapnil Pawar\Documents\React_NIT> cd helloworls
+Set-Location: Cannot find path 'C:\Users\Swapnil Pawar\Documents\React_NIT\helloworls' because it does not exist. 
+
+
+----------------------------------------------
+
+    ---Project already asel tar run process---
+
+PS C:\Users\Swapnil Pawar\Documents\React_NIT> cd helloworld ---> create karate
+PS C:\Users\Swapnil Pawar\Documents\React_NIT\helloworld>
+ npm run dev
+
+> helloworld@0.0.0 dev
+> vite
+
+  VITE v7.3.1  ready in 312 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+  ➜  press h + enter to show help
+
+PS C:\Users\Swapnil Pawar\Documents\React_NIT> cd helloworld ---> create karate
+PS C:\Users\Swapnil Pawar\Documents\React_NIT\helloworld> npm run dev --project run karata
+PS C:\Users\Swapnil Pawar\Documents\React_NIT\helloworld> cd.. -->path remove karata 
+PS C:\Users\Swapnil Pawar\Documents\React_NIT> 
+
+  -----------------------------------------------
+
+PS C:\Users\Swapnil Pawar\Documents\React_NIT\helloworld> npm run build  -->project file develop hote and githunb netlify jevade file tevade upload karata yete
+helloworld@0.0.0 build
+> vite build
+
+vite v7.3.1 building client environment for production...
+✓ 30 modules transformed.
+dist/index.html                   0.52 kB │ gzip:  0.34 kB
+dist/assets/index-BJwcoTrV.css    0.14 kB │ gzip:  0.13 kB
+dist/assets/index-Dw8pHdgf.js   193.41 kB │ gzip: 60.76 kB
+✓ built in 974ms
+
+html,css,javascript folder githib (browser) run hote pan react run hot nahi manun npm run build karav lagate teva convert html,css pramane hote va github upload karata yete 
+
+PS C:\Users\Swapnil Pawar\Documents\React_NIT\helloworld> npm run dev -->purn project githun(brower) run hote
+helloworld@0.0.0 dev
+> vite
+  VITE v7.3.1  ready in 302 ms
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+  ➜  press h + enter to show help
+
+  -------------------------------------------------------------------------
+
+index.css file delate to this file data not show 
+App.jsx file delate to all data not show
+App.jsx file put code this code atomaticaly html file code put
+
+React basically Deals with 4 topics
+1 Components
+2 Props
+3 State and virtual DOM
+4 API'S
+
+import file --->file ghete
+export file ---> file dete
+
+je file run karat ahe te file App.jsx madhe import file name from "./components/file name put kara---> Ex. import Header from "./components/Header"
+
+PS C:\Users\Swapnil Pawar\Documents\React_NIT\basicapi> npm i tailwindcss @tailwindcss/vite -->  vite.config.js file madhe process kel ahe  import tailwindcss from '@tailwindcss/vite'  yamule downnload kel ahe 
+
+Console -->All error show file and line by line 
+
+
