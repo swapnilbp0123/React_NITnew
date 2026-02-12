@@ -114,6 +114,27 @@ je file run karat ahe te file App.jsx madhe import file name from "./components/
 
 PS C:\Users\Swapnil Pawar\Documents\React_NIT\basicapi> npm i tailwindcss @tailwindcss/vite -->  vite.config.js file madhe process kel ahe  import tailwindcss from '@tailwindcss/vite'  yamule downnload kel ahe 
 
-Console -->All error show file and line by line 
+Console -->All error show file and line by line.
+
+----------------------------------------------------------------
+First steps are to configure your credentials in system
+1. Goto Terminal --> new Terminal
+     git config --global user.name "your github username"
+     git config --global user.email "your github email id"
+
+Local Repository: 
+    1. Goto Terminal --> new Terminal 
+    2. git init       (it will intialize or start git in your folder -- working Area)
+    3. git add filenames or git add .     (it will add files to git so that git will track them for changes -- staging Area)
+    Everytime you changed something git understands it because it has a copy in staging area. so after reasonable changes better repeat step 3 again
+    4. git commit -m "you have write what changed you did in message"
+
+Remote/cloud Repository:
+   5. git remote add origin "your repo link" 
+   6. git push -u origin main
+
+   Everytime you have repeat steps 3 , 4 and 6
+
+   --------------------------------------------------------------------------------------------
 
 
